@@ -19,7 +19,7 @@ a{
 header{
     height: 100vh;
     position: relative;
-    background-image: url(home_bg.jpeg);
+    background-image: url(./home_bg.jpeg);
     height: 100vh;
     background-position: center;
     background-repeat: no-repeat;
